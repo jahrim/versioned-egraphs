@@ -198,6 +198,17 @@ let reporter = veg::util::tracing::init_profiler_tracing_subscriber().unwrap();
 reporter.report();
 ```
 
+## Developer Guides
+
+Inside `src/structures` you will find the implementation of the data structures in the paper:
+- `/versiontree`: the implementation of version trees (`mod.rs`).
+- `/unionfind`: the type-class of union-finds (`mod.rs`) and the implementations of the classical union-find (`basic.rs`) and persistent union-find (`persistent.rs`).
+  - `/versioned`: the type-class of versioned union-finds (`mod.rs`) and the implementation of the versioned union-find (`basic.rs`).
+- `/egraph`: the type-class of e-graphs (`mod.rs`) and the implementations of the classical e-graph (`basic.rs`) and persistent e-graph (`persistent.rs`).
+  - `/versioned`: the type-class of versioned e-graphs (`mod.rs`) and the implementation of the versioned e-graphs (`basic.rs`).
+  - `/extensions`: extensions to e-graphs, including the implementation of disequality e-graphs as e-class analysis (`diegraph.rs`).
+  - `/ematching`: the implementation of e-matching on e-graphs, including the ematching machine implemented by egg (`machine.rs`).
+
 ## License
 
 Licensed under the [MIT License](https://github.com/jahrim/versioned-egraphs/blob/master/LICENSE).
