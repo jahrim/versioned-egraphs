@@ -2,11 +2,13 @@
 
 Versioned E-Graphs for conditional equational reasoning.
 
-A versioned e-graph is a semi-persistent data structure that stores many
-equivalence relations over the same set of terms at once. Each relation lives in
-its own *version*. Versions form a tree: a version inherits every term and
-equality of its ancestors, and can extend them with its own assumptions without
-affecting its ancestors or siblings.
+A versioned e-graph is a persistent data structure that stores many equivalence
+relations over the same set of terms at once. Each relation lives in its own *version*.
+Versions form a tree: a version inherits every term and equality of its ancestors,
+and can extend them with its own assumptions without affecting its ancestors or
+siblings.
+
+Paper (PLDI'26): https://dl.acm.org/doi/10.1145/3808249
 
 ## Installation
 
